@@ -87,7 +87,7 @@
         </div>
 
         <!-- WeKnora Cloud -->
-        <div v-if="currentSection === 'weknoracloud'" class="section">
+        <div v-if="branding.showCloudServices && currentSection === 'weknoracloud'" class="section">
           <WeKnoraCloudSettings />
         </div>
 
@@ -240,6 +240,7 @@ import ParserEngineSettings from './ParserEngineSettings.vue'
 import StorageBackendSettings from './StorageBackendSettings.vue'
 import SandboxSettings from './SandboxSettings.vue'
 import WeKnoraCloudSettings from './WeKnoraCloudSettings.vue'
+import branding from '@/config/branding.json'
 import TenantMembers from './TenantMembers.vue'
 import SystemSettings from '@/views/system/SystemSettings.vue'
 import RuntimeQueues from '@/views/system/RuntimeQueues.vue'
@@ -333,6 +334,7 @@ const syncSettingsRoute = (sectionKey: string) => {
 }
 
 const isSectionSupported = (key: string): boolean => {
+  if (key === 'weknoracloud' && !branding.showCloudServices) return false
   if (isIntegrationSection(key)) {
     return deploymentCapabilities.isSupported(
       INTEGRATION_TAB_CAPABILITY[integrationTabFromSection(key)],

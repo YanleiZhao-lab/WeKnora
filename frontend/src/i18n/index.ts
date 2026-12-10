@@ -3,6 +3,8 @@ import { createI18n } from 'vue-i18n'
 import { isEmbedPage } from '../utils/authRefresh.ts'
 import { pluralRules } from './pluralizationRules.ts'
 import { BUILT_IN_DEFAULT, resolveDefaultLocale } from './resolveDefaultLocale.ts'
+import branding from '../config/branding.json'
+import { brandMessages } from '../config/brandMessages.ts'
 
 export const SUPPORTED_MAIN_LOCALES = [
   'zh-CN',
@@ -148,7 +150,7 @@ export async function loadLocaleMessages(rawLocale: string): Promise<SupportedMa
     .then((mod) => {
       const embedSeed = embedSeedMessages.get(target)
       const bundle = embedSeed ? mergePlainRecords(embedSeed, mod.default) : mod.default
-      i18n.global.setLocaleMessage(target, bundle as never)
+      i18n.global.setLocaleMessage(target, brandMessages(bundle, branding.name) as never)
       loadedLocales.add(target)
       return target
     })
@@ -178,9 +180,9 @@ export function seedEmbedLocaleMessages(
     embedSeedMessages.set(locale, seed)
     if (loadedLocales.has(locale)) {
       const current = i18n.global.getLocaleMessage(locale) as unknown as Record<string, unknown>
-      i18n.global.setLocaleMessage(locale, mergePlainRecords(seed, current) as never)
+      i18n.global.setLocaleMessage(locale, brandMessages(mergePlainRecords(seed, current), branding.name) as never)
     } else {
-      i18n.global.setLocaleMessage(locale, seed as never)
+      i18n.global.setLocaleMessage(locale, brandMessages(seed, branding.name) as never)
     }
   }
   return syncEmbedSharedLocale(activeLocale)

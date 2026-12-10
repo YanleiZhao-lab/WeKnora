@@ -2,6 +2,8 @@
 
 访问地址：http://192.168.30.2:8090 。本 fork 采用 WeKnora 完整服务端，不使用 Lite 模式。前端名称与标识统一由 `frontend/src/config/branding.json` 管理；`logoUrl` 留空时显示名称文字，设置为 `/branding/logo.svg` 等本地路径后，将图片放入 `frontend/public/branding/` 并重新构建。
 
+个人界面隐藏官方宣传链接和 WeKnora Cloud 新增入口，帮助链接指向个人仓库的操作手册。品牌设置与验证说明见 [个人界面定制](victor-personal-branding.md)；远程访问方案见 [Tailscale 研究](tailscale-personal-access.md)。
+
 公开注册已关闭；需要其他账户时由管理员添加或邀请。
 
 联想使用 DHCP；服务自检使用回环地址，Web 服务监听本机 IPv4 接口的 8090 端口。若希望访问地址长期固定，可在路由器为该电脑保留当前 IP。

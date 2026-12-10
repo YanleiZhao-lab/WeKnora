@@ -1,6 +1,7 @@
 import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
 import i18n from '@/i18n'
+import branding from '@/config/branding.json'
 import { listModelProviders, type ModelProviderOption } from '@/api/initialization'
 import {
   loadProvidersForType,
@@ -71,7 +72,9 @@ export const useModelProvidersStore = defineStore('modelProviders', () => {
     return request
   }
 
-  const providersFor = (modelType?: string): ModelProviderOption[] => byType.value[normalizeType(modelType)] || []
+  const providersFor = (modelType?: string): ModelProviderOption[] =>
+    (byType.value[normalizeType(modelType)] || [])
+      .filter(provider => branding.showCloudServices || provider.value !== 'weknoracloud')
 
   const isLoading = (modelType?: string): boolean => !!loadingByType.value[normalizeType(modelType)]
 

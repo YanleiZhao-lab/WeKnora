@@ -1,5 +1,9 @@
 {
   "name": "victor_wiki",
   "logoUrl": "",
-  "homeUrl": "https://github.com/YanleiZhao-lab/WeKnora"
+  "homeUrl": "https://github.com/YanleiZhao-lab/WeKnora",
+  "docsUrl": "https://github.com/YanleiZhao-lab/WeKnora/blob/personal/victor-wiki/docs/victor_wiki.md",
+  "docsSourceBaseUrl": "https://github.com/YanleiZhao-lab/WeKnora/blob/personal/victor-wiki/website-docs/",
+  "issueUrl": "https://github.com/YanleiZhao-lab/WeKnora/issues/new",
+  "showCloudServices": false
 }

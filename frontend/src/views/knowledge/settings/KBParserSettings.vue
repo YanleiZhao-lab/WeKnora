@@ -72,6 +72,7 @@ import { type ParserEngineInfo } from '@/api/system'
 import { useEditorResourcesStore } from '@/stores/editorResources'
 import { useUIStore } from '@/stores/ui'
 import { storeToRefs } from 'pinia'
+import branding from '@/config/branding.json'
 
 const { t } = useI18n()
 const editorResources = useEditorResourcesStore()
@@ -338,7 +339,8 @@ async function loadEngines(force = false) {
   loading.value = true
   try {
     await editorResources.ensureParserEngines(force)
-    parserEngines.value = editorResources.parserEngines as ParserEngineInfo[]
+    parserEngines.value = (editorResources.parserEngines as ParserEngineInfo[])
+      .filter(engine => branding.showCloudServices || engine.Name !== 'weknoracloud')
   } catch {
     parserEngines.value = []
   } finally {

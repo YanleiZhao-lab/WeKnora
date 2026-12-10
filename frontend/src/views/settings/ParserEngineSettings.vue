@@ -432,6 +432,7 @@ import {
   type ParserEngineConfig,
 } from '@/api/system'
 import { getWeKnoraCloudStatus } from '@/api/model'
+import branding from '@/config/branding.json'
 
 const { t } = useI18n()
 const uiStore = useUIStore()
@@ -527,7 +528,7 @@ const ENGINE_ORDER: Record<string, number> = {
 }
 
 const sortedEngines = computed(() => {
-  return [...engines.value].sort((a, b) => {
+  return engines.value.filter(engine => branding.showCloudServices || engine.Name !== 'weknoracloud').sort((a, b) => {
     const oa = ENGINE_ORDER[a.Name] ?? 100
     const ob = ENGINE_ORDER[b.Name] ?? 100
     if (oa !== ob) return oa - ob

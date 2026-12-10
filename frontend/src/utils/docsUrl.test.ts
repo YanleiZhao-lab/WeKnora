@@ -40,7 +40,8 @@ test('every linked doc page and anchor exists in website-docs', () => {
   }
 })
 
-test('docsUrl points at the public docs site', () => {
-  assert.equal(docsUrl('home'), 'https://weknora.weixin.qq.com/docs/')
-  assert.equal(docsUrl('models'), 'https://weknora.weixin.qq.com/docs/03-features/06-models')
+test('docsUrl points at the personal manual and matching source documentation', () => {
+  assert.equal(docsUrl('home'), 'https://github.com/YanleiZhao-lab/WeKnora/blob/personal/victor-wiki/docs/victor_wiki.md')
+  assert.equal(docsUrl('models'), 'https://github.com/YanleiZhao-lab/WeKnora/blob/personal/victor-wiki/website-docs/03-features/06-models.md')
+  assert.equal(docsUrl('modelsCompat'), docsUrl('models'))
 })

@@ -2393,11 +2393,11 @@ const downloadExampleOptions = computed(() => [
 // 示例数据
 const exampleData: FAQEntryPayload[] = [
   {
-    standard_question: '什么是 WeKnora？',
-    answers: ['WeKnora 是一个智能知识库管理系统', '它支持多种知识库类型和导入方式'],
-    similar_questions: ['WeKnora 是什么？', '介绍一下 WeKnora'],
-    negative_questions: ['这不是 WeKnora', '与 WeKnora 无关'],
-    tag_name: '产品介绍',
+    standard_question: '资料多久复查一次？',
+    answers: ['资料每 21 天复查一次', '复查时更新过时内容并核对原文来源'],
+    similar_questions: ['资料复查周期是多少？', '多久更新一次资料？'],
+    negative_questions: ['如何修改登录密码？'],
+    tag_name: '资料维护',
   },
   {
     standard_question: '如何创建知识库？',
