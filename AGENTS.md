@@ -2,7 +2,7 @@
 
 ## 工作与部署
 
-- 本地开发主目录为 `E:\AI\Github\WeKnora`，正式部署位于联想电脑。项目事实和继续工作的入口见 `docs/victor_wiki-handoff.md`，操作说明见 `docs/victor_wiki.md`。
+- 本地开发主目录为 `E:\AI\Github\victor_wiki\WeKnora`，正式部署位于联想电脑。项目事实和继续工作的入口见 `docs/victor_wiki-handoff.md`，操作说明见 `docs/victor_wiki.md`。
 - 使用个人 fork 的 `personal/victor-wiki` 分支保留定制，官方 `main` 作为上游参考。跟进官方稳定版；GitHub 负责保存和同步源码，构建、运行和打包由联想电脑完成。
 - 实施代码改动前核对当前更改、目标接口和相关测试。在独立 worktree 与任务分支实施，聚焦验收通过后提交；保护无关更改。
 - 部署和资料处理沿用用户明确授权的范围。升级、迁移和回滚前核对实际运行版本与备份，不用源码记录推断数据库当前状态。

@@ -1,6 +1,6 @@
 # victor_wiki：继续开发与本轮交接
 
-后续工作统一从 `E:\AI\Github\WeKnora` 开始。代码与资料归集已完成；本轮继续实施个人品牌界面，范围见 `docs/victor-personal-branding.md`。MinerU 部署与新一轮问答优化尚未实施。
+后续工作统一从 `E:\AI\Github\victor_wiki\WeKnora` 开始。代码与资料归集已完成；本轮继续实施个人品牌界面，范围见 `docs/victor-personal-branding.md`。MinerU 部署与新一轮问答优化尚未实施。
 
 ## 下一阶段要交付什么
 
@@ -18,7 +18,7 @@
 
 | 项目 | 已确认状态 |
 | --- | --- |
-| 本机代码 | `E:\AI\Github\WeKnora`，从个人 fork 克隆 |
+| 本机代码 | `E:\AI\Github\victor_wiki\WeKnora`，从个人 fork 克隆 |
 | 个人仓库 | `https://github.com/YanleiZhao-lab/WeKnora` |
 | 上游仓库 | `https://github.com/Tencent/WeKnora` |
 | 个人分支 | `personal/victor-wiki` |

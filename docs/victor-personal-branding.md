@@ -14,6 +14,6 @@
 - 普通产品欢迎文案使用个人名称；URL、签名头和模型接口标识保持有效。
 - 完成前端构建、针对文案和文档链接的测试，并检查实际页面。
 
-开发目录为 `E:\AI\Github\WeKnora\.worktrees\personal-branding`，分支为 `feat/personal-branding`。构建和部署沿用联想电脑现有入口，前端镜像单独切换，保留旧镜像以便恢复。
+开发目录为 `E:\AI\Github\victor_wiki\WeKnora\.worktrees\personal-branding`，分支为 `feat/personal-branding`。构建和部署沿用联想电脑现有入口，前端镜像单独切换，保留旧镜像以便恢复。
 
 2026-12-10 验证：前端构建成功；4 项文案与文档链接测试通过；`vue-tsc --build` 在 4096 MB Node 堆上限下通过。实际页面检查覆盖桌面登录页、390 像素手机宽度、中文与英文切换、登录后的账户菜单和解析引擎列表。手机宽度没有横向溢出，登录页中的官方链接数量为零。浏览器通过现有管理员账号的正常登录接口建立验证会话。
